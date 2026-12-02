@@ -19,7 +19,7 @@
 <h2>2. Resumo</h2>
 <ul>
 <li>Não é preciso criar conta para usar o app.</li>
-<li>O Librx não tem anúncios, não usa ferramentas de análise de uso nem de rastreamento e não vende dados.</li>
+<li>O Librx não tem anúncios, não usa ferramentas próprias de análise de uso nem de rastreamento e não vende dados. A única exceção técnica é o diagnóstico da biblioteca de tradução do Google, descrito no item 7.</li>
 <li>Seus livros ficam no aparelho. O conteúdo deles só sai do aparelho se você mesmo pedir a cópia de um livro na nuvem.</li>
 <li>A conta, a sincronização e a cópia na nuvem são opcionais e podem ser desligadas ou apagadas a qualquer momento.</li>
 </ul>
@@ -47,13 +47,13 @@
 <li><strong>Loja de livros gratuitos:</strong> catálogo do Projeto Gutenberg (Gutendex e espelho oficial gutenberg.pglaf.org). Recebem os termos de busca, os filtros e os pedidos de capas e de download.</li>
 <li><strong>Busca de dados e sinopses:</strong> Open Library e Wikipédia. Recebem o título e o autor do livro quando você pede essa busca.</li>
 <li><strong>Sinopse escrita por IA:</strong> exige conta. O app envia o título, o autor, o ano e o texto público encontrado (por exemplo, da Wikipédia) para o nosso servidor, que pede ao Google Gemini uma sinopse em português. O Gemini é usado no nível gratuito do Google, e o Google pode usar o que recebe para melhorar os próprios serviços. Por isso, nada além desses dados públicos do livro é enviado.</li>
-<li><strong>Tradução:</strong> feita no próprio aparelho (Google ML Kit). Na primeira vez, o app baixa do Google o pacote do idioma; o texto traduzido não sai do aparelho.</li>
+<li><strong>Tradução:</strong> feita no próprio aparelho (Google ML Kit). Na primeira vez, o app baixa do Google o pacote do idioma; o texto traduzido não sai do aparelho. Quando a tradução é usada, a biblioteca ML Kit envia ao Google dados técnicos de diagnóstico: fabricante, modelo e versão do Android do aparelho, versão do app, idiomas escolhidos, tempos de resposta, erros e identificadores de instalação (que não se destinam a identificar você). O Google usa esses dados para diagnóstico e análise de uso da própria biblioteca e informa que não os repassa a terceiros.</li>
 <li><strong>Dicionário:</strong> o app abre o dicionário instalado no seu aparelho, que segue as regras dele.</li>
 </ul>
 <p>Base legal: execução do serviço que você pediu (art. 7º, V).</p>
 
 <h2>8. Onde os dados ficam e com quem são compartilhados</h2>
-<p>A conta, a sincronização, as cópias na nuvem e o limite de uso da IA ficam no Supabase, provedor de banco de dados e armazenamento em nuvem, em servidores no Brasil (região São Paulo). O Google, que recebe só o que está descrito no item 7 (dados públicos do livro para a sinopse por IA e o pedido do pacote de tradução), pode processar esses dados fora do Brasil; essa transferência internacional segue o art. 33 da LGPD, com as salvaguardas contratuais do próprio Google. Os serviços de catálogo e consulta do item 7 (Projeto Gutenberg, Open Library e Wikipédia) ficam no exterior e recebem apenas termos de busca, títulos e autores.</p>
+<p>A conta, a sincronização, as cópias na nuvem e o limite de uso da IA ficam no Supabase, provedor de banco de dados e armazenamento em nuvem, em servidores no Brasil (região São Paulo). O Google, que recebe só o que está descrito no item 7 (dados públicos do livro para a sinopse por IA, o pedido do pacote de tradução e os dados técnicos de diagnóstico da tradução), pode processar esses dados fora do Brasil; essa transferência internacional segue o art. 33 da LGPD, com as salvaguardas contratuais do próprio Google. Os serviços de catálogo e consulta do item 7 (Projeto Gutenberg, Open Library e Wikipédia) ficam no exterior e recebem apenas termos de busca, títulos e autores.</p>
 <p>Não vendemos, alugamos nem compartilhamos dados pessoais para publicidade. Dados só seriam entregues a autoridades quando a lei obrigar.</p>
 
 <h2>9. Por quanto tempo guardamos</h2>
