@@ -1,0 +1,31 @@
+/* Páginas públicas do Librx (política de privacidade e exclusão de conta). */
+:root {
+  --fundo: #fffcf5;
+  --texto: #1e1c18;
+  --secundario: #5e5a50;
+  --destaque: #735d2e;
+  --linha: #d8d0bf;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --fundo: #0b0a09;
+    --texto: #efe9dd;
+    --secundario: #a9a293;
+    --destaque: #d9bf86;
+    --linha: #36302a;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--fundo);
+  color: var(--texto);
+  font: 17px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+main { max-width: 720px; margin: 0 auto; padding: 32px 16px 64px; }
+h1 { font-family: Georgia, "Times New Roman", serif; font-weight: 600; font-size: 2rem; line-height: 1.2; margin: 0 0 8px; }
+h2 { font-size: 1.15rem; margin: 36px 0 8px; padding-top: 16px; border-top: 1px solid var(--linha); }
+a { color: var(--destaque); }
+li { margin: 6px 0; }
+.meta { color: var(--secundario); font-size: 0.95rem; }
+.pendente { background: #ffe08a; color: #1e1c18; padding: 0 4px; border-radius: 3px; }
